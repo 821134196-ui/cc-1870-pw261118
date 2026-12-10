@@ -1,0 +1,6 @@
+# Windows batch files need CRLF
+*.bat text eol=crlf
+
+# Sources
+*.v text eol=lf
+Makefile text eol=lf
